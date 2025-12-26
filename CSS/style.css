@@ -1,0 +1,33 @@
+button {
+    background-color: white;
+    height: 50px;
+    width: 100px;
+    margin: 20px;
+    /* margin-top: 300px; */
+}
+
+#buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#start {
+    border: .5px solid green;
+    color: green;
+}
+
+#pause {
+    border: .5px solid red;
+    color: red;
+}
+
+#reset {
+    border: .5px solid orange;
+    color: orange;
+}
+
+#cast {
+    border: .5px solid black;
+    color: black;
+}
